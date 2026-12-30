@@ -1,0 +1,20 @@
+{
+  "title": "Analysis code for prioritizing patients with cirrhosis for oral glucose tolerance testing",
+  "upload_type": "software",
+  "description": "Python code for developing and internally evaluating a model that prioritizes oral glucose tolerance testing in adults with cirrhosis. The analysis compares a seven-predictor logistic regression model with models based on fasting plasma glucose, HbA1c or both. The repository includes predictor selection, repeated cross-validation, threshold assessment, plotting routines, tests and a synthetic example. No patient-level data, individual predictions or fitted models are included. Reproducing the study estimates requires authorized access to the study data.",
+  "creators": [
+    {
+      "name": "Cao, Shengyu"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "version": "1.0.0",
+  "keywords": [
+    "cirrhosis",
+    "oral glucose tolerance test",
+    "clinical prediction model",
+    "internal validation",
+    "Python"
+  ]
+}
