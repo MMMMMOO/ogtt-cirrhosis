@@ -1,0 +1,24 @@
+# Deny by default, including local data, output tables, PDFs, models and credentials.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/ogtt/
+!/ogtt/__init__.py
+!/ogtt/__main__.py
+!/ogtt/model.py
+!/ogtt/data.py
+!/ogtt/analysis.py
+!/ogtt/metrics.py
+!/ogtt/validation.py
+!/ogtt/development.py
+!/ogtt/diagnostics.py
+!/ogtt/plots.py
+!/ogtt/overview.py
+!/docs/
+!/docs/input.md
+!/docs/analysis.md
+!/tests/
+!/tests/test_workflow.py
+!/ogtt/nested.py
+!/tests/test_nested.py
